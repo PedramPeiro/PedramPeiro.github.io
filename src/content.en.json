@@ -1,0 +1,361 @@
+{
+  "lang": "en",
+  "locale": "en-CA",
+  "description": "PhD student in Management Science at HEC Montréal working on sequential decision-making under uncertainty, stochastic and robust optimization, and applied machine learning.",
+  "role": "PhD Student in Management Science",
+  "nav": {
+    "label": "Main",
+    "about": "About",
+    "research": "Research",
+    "teaching": "Teaching",
+    "cv": "CV",
+    "game": "Game",
+    "other": "Français",
+    "otherLang": "fr",
+    "projects": "Projects"
+  },
+  "photoAlt": "Portrait of Pedram Peiroasfia",
+  "email": "Email",
+  "about": {
+    "bio": [
+      "I am a PhD student in Management Science at HEC Montréal, supervised by {delage} and {daryalal}. My research combines machine learning and optimization for sequential decision-making under uncertainty.",
+      "I was fast-tracked into the PhD from the MSc in Data Science and Business Analytics at HEC Montréal. Before that, I completed a BSc in Industrial Engineering at Amirkabir University of Technology (Tehran Polytechnic). I also worked as a data scientist at Didar CRM and as an intern at Aviva Canada."
+    ],
+    "areasLabel": "Research areas",
+    "areas": "Sequential decision-making under uncertainty, stochastic and robust optimization, large-scale optimization, applied machine learning",
+    "gameLine": "For a short introduction to decisions under uncertainty, try running a {game}.",
+    "gameLink": "bagel shop for five days",
+    "newsLabel": "News",
+    "news": [
+      [
+        "Dec 2026",
+        "Awarded the 21st Century Merit Scholarship, Fondation HEC Montréal."
+      ],
+      [
+        "Nov 2026",
+        "Awarded the GERAD Doctoral Scholarship of Excellence."
+      ],
+      [
+        "Aug 2026",
+        "New preprint on risk-aware surgical scheduling."
+      ],
+      [
+        "May 2026",
+        "Finalist in the poster competition at Optimization Days (JOPT) 2026."
+      ]
+    ]
+  },
+  "research": {
+    "groups": [
+      {
+        "heading": "Working papers",
+        "items": [
+          {
+            "title": "Beyond Expected Values and Isolated Operating Rooms: Risk-Aware Surgical Episode Scheduling in Single-Entry Networks",
+            "authors": "P. Peiroasfia, M. Daryalal, V. Roshanaei",
+            "note": "2026",
+            "link": "Preprint",
+            "url": "https://optimization-online.org/2026/08/beyond-isolated-operating-rooms-risk-aware-surgical-episode-scheduling-in-single-entry-networks/"
+          },
+          {
+            "title": "A Logic-based Benders Decomposition Framework for the Robust Flexible Job Shop Scheduling Problem",
+            "authors": "P. Peiroasfia, M. Daryalal, V. Roshanaei",
+            "note": "Work in progress",
+            "link": "",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "heading": "Reports",
+        "items": [
+          {
+            "title": "Air Canada: Contact Centre Staffing Forecasting",
+            "authors": "S. Abdalrhaman, A. Barooni, P. Peiroasfia, et al.",
+            "note": "Proceedings of the 14th Montréal Industrial Problem Solving Workshop, Les Cahiers du GERAD, G-2024-76, 2024",
+            "link": "Report",
+            "url": "https://www.gerad.ca/papers/G-2024-76.pdf"
+          }
+        ]
+      }
+    ],
+    "talksLabel": "Presentations",
+    "talks": [
+      [
+        "Jul 2026",
+        "ORAHS 2026, Belfast (presented by M. Daryalal)"
+      ],
+      [
+        "May 2026",
+        "Optimization Days (JOPT) 2026, Montréal, poster"
+      ],
+      [
+        "Jun 2025",
+        "CORS 2025, Edmonton"
+      ]
+    ],
+    "serviceLabel": "Service",
+    "service": [
+      [
+        "2026",
+        "Ad hoc reviewer, International Journal of Production Research"
+      ]
+    ]
+  },
+  "teaching": {
+    "label": "Teaching assistant",
+    "places": [
+      [
+        "HEC Montréal",
+        [
+          [
+            "Fall 2024",
+            "Mathematics for Financial Engineering"
+          ]
+        ]
+      ],
+      [
+        "Amirkabir University of Technology",
+        [
+          [
+            "2022, 2023",
+            "Engineering Statistics"
+          ],
+          [
+            "2022",
+            "Inventory Planning and Control I"
+          ],
+          [
+            "2021, 2022",
+            "Probability Theory and Applications"
+          ],
+          [
+            "2022",
+            "Statistical Quality Control"
+          ],
+          [
+            "2021, 2022",
+            "Engineering Economics"
+          ]
+        ]
+      ]
+    ],
+    "videoLabel": "Videos",
+    "video": "My {link} (43 videos, in Persian) is free to watch.",
+    "videoLink": "Engineering Economics series on YouTube"
+  },
+  "cv": {
+    "sections": [
+      [
+        "Education",
+        [
+          [
+            "2025 to now",
+            "PhD, Management Science",
+            "HEC Montréal. GPA 4.24/4.3"
+          ],
+          [
+            "2024 to 2025",
+            "MSc, Data Science and Business Analytics (fast-tracked to the PhD)",
+            "HEC Montréal. GPA 4.17/4.3"
+          ],
+          [
+            "2019 to 2023",
+            "BSc, Industrial Engineering and Information Systems",
+            "Amirkabir University of Technology. GPA 19.47/20, ranked first of 94"
+          ]
+        ]
+      ],
+      [
+        "Experience",
+        [
+          [
+            "2025",
+            "Data Science Intern",
+            "Aviva Canada, Montréal"
+          ],
+          [
+            "2022 to 2023",
+            "Data Scientist",
+            "Didar CRM, Tehran"
+          ]
+        ]
+      ],
+      [
+        "Awards",
+        [
+          [
+            "2026",
+            "21st Century Merit Scholarship",
+            "Fondation HEC Montréal"
+          ],
+          [
+            "2026",
+            "Doctoral Scholarship of Excellence",
+            "GERAD"
+          ],
+          [
+            "2026",
+            "Poster competition finalist",
+            "Optimization Days (JOPT)"
+          ],
+          [
+            "2025",
+            "J.A. DeSève Merit-Based Bursary",
+            "HEC Montréal"
+          ],
+          [
+            "2024",
+            "NSERC-CREATE Fin-ML Graduate Scholarship",
+            "IVADO and NSERC"
+          ],
+          [
+            "2024",
+            "MSc Research Scholarship",
+            "HEC Montréal"
+          ]
+        ]
+      ],
+      [
+        "Community",
+        [
+          [
+            "2026 to now",
+            "Communications Representative",
+            "Caspian, Iranian Students' Association"
+          ],
+          [
+            "2026 to now",
+            "Internal Affairs Representative",
+            "Caspian, Iranian Students' Association"
+          ],
+          [
+            "2024 to now",
+            "Peer Mentor",
+            "HEC Montréal"
+          ],
+          [
+            "2025 to 2026",
+            "VP of Education",
+            "HEConnecte"
+          ]
+        ]
+      ]
+    ]
+  },
+  "game": {
+    "heading": "Five winter days in a Montréal bagel shop",
+    "rules": "Bake each morning, before you know the weather or how many people will come. A dozen costs $5 to bake and sells for $14. Unsold bagels keep for one more day.",
+    "treeAlt": "Tree of every possible weather sequence over five days, with your path highlighted",
+    "dayNames": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "dayLong": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "weather": [
+      "clear",
+      "snow",
+      "storm"
+    ],
+    "forecast": "Forecast for {day}",
+    "demandHint": [
+      "9 to 13 dozen wanted",
+      "5 to 9 dozen wanted",
+      "1 to 4 dozen wanted"
+    ],
+    "left": "Left from yesterday",
+    "till": "Till",
+    "dozen": "{n} dozen",
+    "howMany": "How many dozen do you bake?",
+    "bake": "Bake {n} dozen",
+    "bakeNone": "Bake nothing",
+    "start": "The week starts after a clear Sunday, with empty shelves.",
+    "log": "{day}: {weather}. Customers wanted {demand} dozen and you sold {sold}. {extra}Day's result: {profit}.",
+    "missed": "{n} went home without. ",
+    "wasted": "{n} went stale. ",
+    "endHeading": "The week is over",
+    "you": "You",
+    "policy": "Optimal policy",
+    "oracle": "Perfect hindsight",
+    "policyNote": "knew only the odds, like you",
+    "oracleNote": "knew the whole week in advance",
+    "verdictWin": "You beat the optimal policy this week. Enjoy it: over many weeks, no strategy with the same information earns more on average.",
+    "verdictTie": "You matched the optimal policy exactly. Either you have good instincts or you should consider a PhD.",
+    "verdictLose": "The optimal policy finished ahead this week. It saw the same forecasts you did, and weighed every future they allowed.",
+    "bakes": "Dozens baked each day",
+    "wanted": "Customers wanted",
+    "histHeading": "The same policy, over 1,000 other weeks",
+    "histAlt": "Histogram of the optimal policy's result over 1,000 simulated weeks, from {min} to {max}, averaging {mean}. Your result was {you}.",
+    "histText": "It averages {mean}, but the worst tenth of weeks average only {cvar}. The decisions were just as good in those weeks. The future was not.",
+    "histBridge": "Choosing decisions that also hold up in those bad weeks is what risk-aware optimization is about.",
+    "again": "Run another week",
+    "toResearch": "See my research",
+    "toy": "This is a toy model, solved exactly in your browser. The real problems are far too large for that, which is where the research starts."
+  },
+  "projects": {
+    "linkLabel": "Code",
+    "groups": [
+      {
+        "heading": "In industry",
+        "items": [
+          [
+            "Credit score estimation for policy pricing",
+            "Aviva Canada, 2025",
+            "Estimating missing credit scores when the customers who share them are not representative of the rest.",
+            ""
+          ],
+          [
+            "Customer health scores",
+            "Didar CRM, 2022 to 2023",
+            "Scores that help support and retention teams see which accounts are at risk of leaving.",
+            ""
+          ],
+          [
+            "Process mining of sales pipelines",
+            "Didar CRM, 2022 to 2023",
+            "Finding delays, repeated steps and refund risk in CRM logs. This was also my bachelor’s thesis.",
+            ""
+          ],
+          [
+            "Active customer forecasting",
+            "Didar CRM, 2022 to 2023",
+            "90-day forecasts with a convolutional LSTM, after removing outliers with autoencoders.",
+            ""
+          ]
+        ]
+      },
+      {
+        "heading": "Academic",
+        "items": [
+          [
+            "Repair workshop optimization",
+            "HEC Montréal, 2024",
+            "Multi-objective Bayesian optimization of a simulated workshop, balancing queues and cost.",
+            "https://github.com/PedramPeiro/sample-efficient-optimization"
+          ],
+          [
+            "BIXI bike rentals",
+            "HEC Montréal, 2024",
+            "Regression and mixed-effects models of bike-sharing trips in Montréal.",
+            "https://github.com/PedramPeiro/statistical-modelling"
+          ],
+          [
+            "Pneumonia detection",
+            "HEC Montréal, 2024",
+            "Vision transformers compared with a convolutional network on chest X-rays.",
+            "https://github.com/PedramPeiro/ViT-for-Pneumonia-Detection"
+          ]
+        ]
+      }
+    ]
+  }
+}

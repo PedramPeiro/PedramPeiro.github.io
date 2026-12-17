@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeu | Pedram Peiroasfia</title>
+<meta name="description" content="Doctorant en sciences de la gestion à HEC Montréal. Prise de décision séquentielle dans l’incertitude, optimisation stochastique et robuste, apprentissage automatique appliqué.">
+<link rel="canonical" href="https://pedrampeiro.github.io/fr/game/">
+<link rel="alternate" hreflang="en" href="https://pedrampeiro.github.io/game/">
+<link rel="alternate" hreflang="fr" href="https://pedrampeiro.github.io/fr/game/">
+<meta property="og:title" content="Jeu | Pedram Peiroasfia">
+<meta property="og:description" content="Doctorant en sciences de la gestion à HEC Montréal. Prise de décision séquentielle dans l’incertitude, optimisation stochastique et robuste, apprentissage automatique appliqué.">
+<meta property="og:image" content="https://pedrampeiro.github.io/assets/pedram.webp">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <div><h1 class="name"><a href="../../fr/">Pedram Peiroasfia</a></h1><p class="role">Doctorant en sciences de la gestion, HEC Montréal</p></div>
+  <nav aria-label="Principale">
+    <a href="../../fr/">À propos</a>
+<a href="../../fr/research/">Recherche</a>
+<a href="../../fr/projects/">Projets</a>
+<a href="../../fr/teaching/">Enseignement</a>
+<a href="../../fr/cv/">CV</a>
+<a href="../../fr/game/" aria-current="page">Jeu</a>
+    <a href="../../game/" lang="en" hreflang="en">English</a>
+  </nav>
+</div></header>
+<main class="wrap gamepage" id="game">
+  <h2>Cinq jours d’hiver dans un commerce de bagels à Montréal</h2>
+  <p class="rules">Chaque matin, enfournez avant de connaître la météo et le nombre de clients. Une douzaine coûte 5 $ à produire et se vend 14 $. Les bagels invendus se gardent un jour de plus.</p>
+  <div class="tree" id="tree" role="img" aria-label="Arbre de toutes les séquences météo possibles sur cinq jours, avec votre trajectoire en évidence"></div>
+  <div id="counter" class="counter">
+    <div class="forecast"><h3 id="fc-title"></h3><ul id="fc-list"></ul></div>
+    <form class="bake" id="bake-form">
+      <label for="bake">Combien de douzaines enfournez-vous ?</label>
+      <div class="bagels" id="bagels" aria-hidden="true"></div>
+      <input type="range" id="bake" min="0" max="14" step="1" value="8">
+      <button type="submit" id="bake-btn"></button>
+    </form>
+    <dl class="stock">
+      <div><dt>Restes d’hier</dt><dd id="left"></dd></div>
+      <div><dt>Caisse</dt><dd id="till"></dd></div>
+    </dl>
+  </div>
+  <p id="log" class="log" role="status">La semaine commence après un dimanche clair, avec des étagères vides.</p>
+  <div id="result" class="result" hidden></div>
+</main>
+<script type="application/json" id="strings">{"locale":"fr-CA","heading":"Cinq jours d’hiver dans un commerce de bagels à Montréal","rules":"Chaque matin, enfournez avant de connaître la météo et le nombre de clients. Une douzaine coûte 5 $ à produire et se vend 14 $. Les bagels invendus se gardent un jour de plus.","treeAlt":"Arbre de toutes les séquences météo possibles sur cinq jours, avec votre trajectoire en évidence","dayNames":["Lun","Mar","Mer","Jeu","Ven"],"dayLong":["Lundi","Mardi","Mercredi","Jeudi","Vendredi"],"weather":["temps clair","neige","tempête"],"forecast":"Prévisions : {day}","demandHint":["de 9 à 13 douzaines demandées","de 5 à 9 douzaines demandées","de 1 à 4 douzaines demandées"],"left":"Restes d’hier","till":"Caisse","dozen":"{n} dz","howMany":"Combien de douzaines enfournez-vous ?","bake":"Enfourner {n} dz","bakeNone":"Ne rien enfourner","start":"La semaine commence après un dimanche clair, avec des étagères vides.","log":"{day} : {weather}. Demande : {demand} dz. Ventes : {sold} dz. {extra}Résultat du jour : {profit}.","missed":"Ventes manquées : {n} dz. ","wasted":"Pertes : {n} dz. ","endHeading":"La semaine est terminée","you":"Vous","policy":"Politique optimale","oracle":"Avec le recul parfait","policyNote":"ne connaissait que les probabilités, comme vous","oracleNote":"connaissait toute la semaine d’avance","verdictWin":"Vous avez battu la politique optimale cette semaine. Profitez-en : sur un grand nombre de semaines, aucune stratégie disposant de la même information ne gagne plus en moyenne.","verdictTie":"Vous avez fait exactement aussi bien que la politique optimale. Soit vous avez un bon instinct, soit vous devriez songer au doctorat.","verdictLose":"La politique optimale termine devant vous cette semaine. Elle a vu les mêmes prévisions que vous, et a pesé tous les avenirs possibles.","bakes":"Douzaines enfournées chaque jour","wanted":"Demande des clients","histHeading":"La même politique, sur 1 000 autres semaines","histAlt":"Histogramme du résultat de la politique optimale sur 1 000 semaines simulées, de {min} à {max}, avec une moyenne de {mean}. Votre résultat : {you}.","histText":"Elle rapporte {mean} en moyenne, mais seulement {cvar} en moyenne dans le pire dixième des semaines. Les décisions y étaient tout aussi bonnes. L’avenir, non.","histBridge":"Choisir des décisions qui tiennent aussi dans ces mauvaises semaines, c’est l’objet de l’optimisation sensible au risque.","again":"Rejouer une semaine","toResearch":"Voir ma recherche","toy":"C’est un modèle jouet, résolu exactement dans votre navigateur. Les vrais problèmes sont beaucoup trop grands pour cela, et c’est là que la recherche commence."}</script>
+<script type="module" src="../../assets/game.js"></script>
+<footer><div class="wrap">© 2026 Pedram Peiroasfia</div></footer>
+</body>
+</html>

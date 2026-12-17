@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game | Pedram Peiroasfia</title>
+<meta name="description" content="PhD student in Management Science at HEC Montréal working on sequential decision-making under uncertainty, stochastic and robust optimization, and applied machine learning.">
+<link rel="canonical" href="https://pedrampeiro.github.io/game/">
+<link rel="alternate" hreflang="en" href="https://pedrampeiro.github.io/game/">
+<link rel="alternate" hreflang="fr" href="https://pedrampeiro.github.io/fr/game/">
+<meta property="og:title" content="Game | Pedram Peiroasfia">
+<meta property="og:description" content="PhD student in Management Science at HEC Montréal working on sequential decision-making under uncertainty, stochastic and robust optimization, and applied machine learning.">
+<meta property="og:image" content="https://pedrampeiro.github.io/assets/pedram.webp">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <div><h1 class="name"><a href="../">Pedram Peiroasfia</a></h1><p class="role">PhD Student in Management Science, HEC Montréal</p></div>
+  <nav aria-label="Main">
+    <a href="../">About</a>
+<a href="../research/">Research</a>
+<a href="../projects/">Projects</a>
+<a href="../teaching/">Teaching</a>
+<a href="../cv/">CV</a>
+<a href="../game/" aria-current="page">Game</a>
+    <a href="../fr/game/" lang="fr" hreflang="fr">Français</a>
+  </nav>
+</div></header>
+<main class="wrap gamepage" id="game">
+  <h2>Five winter days in a Montréal bagel shop</h2>
+  <p class="rules">Bake each morning, before you know the weather or how many people will come. A dozen costs $5 to bake and sells for $14. Unsold bagels keep for one more day.</p>
+  <div class="tree" id="tree" role="img" aria-label="Tree of every possible weather sequence over five days, with your path highlighted"></div>
+  <div id="counter" class="counter">
+    <div class="forecast"><h3 id="fc-title"></h3><ul id="fc-list"></ul></div>
+    <form class="bake" id="bake-form">
+      <label for="bake">How many dozen do you bake?</label>
+      <div class="bagels" id="bagels" aria-hidden="true"></div>
+      <input type="range" id="bake" min="0" max="14" step="1" value="8">
+      <button type="submit" id="bake-btn"></button>
+    </form>
+    <dl class="stock">
+      <div><dt>Left from yesterday</dt><dd id="left"></dd></div>
+      <div><dt>Till</dt><dd id="till"></dd></div>
+    </dl>
+  </div>
+  <p id="log" class="log" role="status">The week starts after a clear Sunday, with empty shelves.</p>
+  <div id="result" class="result" hidden></div>
+</main>
+<script type="application/json" id="strings">{"locale":"en-CA","heading":"Five winter days in a Montréal bagel shop","rules":"Bake each morning, before you know the weather or how many people will come. A dozen costs $5 to bake and sells for $14. Unsold bagels keep for one more day.","treeAlt":"Tree of every possible weather sequence over five days, with your path highlighted","dayNames":["Mon","Tue","Wed","Thu","Fri"],"dayLong":["Monday","Tuesday","Wednesday","Thursday","Friday"],"weather":["clear","snow","storm"],"forecast":"Forecast for {day}","demandHint":["9 to 13 dozen wanted","5 to 9 dozen wanted","1 to 4 dozen wanted"],"left":"Left from yesterday","till":"Till","dozen":"{n} dozen","howMany":"How many dozen do you bake?","bake":"Bake {n} dozen","bakeNone":"Bake nothing","start":"The week starts after a clear Sunday, with empty shelves.","log":"{day}: {weather}. Customers wanted {demand} dozen and you sold {sold}. {extra}Day’s result: {profit}.","missed":"{n} went home without. ","wasted":"{n} went stale. ","endHeading":"The week is over","you":"You","policy":"Optimal policy","oracle":"Perfect hindsight","policyNote":"knew only the odds, like you","oracleNote":"knew the whole week in advance","verdictWin":"You beat the optimal policy this week. Enjoy it: over many weeks, no strategy with the same information earns more on average.","verdictTie":"You matched the optimal policy exactly. Either you have good instincts or you should consider a PhD.","verdictLose":"The optimal policy finished ahead this week. It saw the same forecasts you did, and weighed every future they allowed.","bakes":"Dozens baked each day","wanted":"Customers wanted","histHeading":"The same policy, over 1,000 other weeks","histAlt":"Histogram of the optimal policy’s result over 1,000 simulated weeks, from {min} to {max}, averaging {mean}. Your result was {you}.","histText":"It averages {mean}, but the worst tenth of weeks average only {cvar}. The decisions were just as good in those weeks. The future was not.","histBridge":"Choosing decisions that also hold up in those bad weeks is what risk-aware optimization is about.","again":"Run another week","toResearch":"See my research","toy":"This is a toy model, solved exactly in your browser. The real problems are far too large for that, which is where the research starts."}</script>
+<script type="module" src="../assets/game.js"></script>
+<footer><div class="wrap">© 2026 Pedram Peiroasfia</div></footer>
+</body>
+</html>
